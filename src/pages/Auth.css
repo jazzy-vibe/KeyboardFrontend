@@ -1,0 +1,39 @@
+.auth-page {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: var(--bg);
+}
+
+.auth-form {
+    width: 320px;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 2rem;
+    border-radius: 16px;
+    background: var(--textarea-bg);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, .15);
+}
+
+.auth-form input {
+    padding: .75rem;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+.auth-form button {
+    padding: .75rem;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.link-button {
+    background: none;
+    border: none;
+    color: #2563eb;
+    cursor: pointer;
+    padding: 0;
+}

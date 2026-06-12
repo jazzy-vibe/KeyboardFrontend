@@ -1,0 +1,23 @@
+.keyboard {
+  margin-top: 1.5rem;
+}
+
+.keyboard-row {
+  display: flex;
+  justify-content: center;
+}
+
+.keyboard-status {
+  display: flex;
+  gap: 2rem;
+  margin-bottom: 1rem;
+  font-weight: bold;
+}
+
+.status-on {
+  color: limegreen;
+}
+
+.status-off {
+  color: gray;
+}

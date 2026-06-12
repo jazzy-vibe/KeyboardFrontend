@@ -1,0 +1,52 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  background: var(--navbar-bg);
+  color: var(--navbar-text);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, .15);
+}
+
+.navbar-title {
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+.navbar-actions {
+  display: flex;
+  gap: 1rem;
+}
+
+.navbar-button {
+  border: none;
+  border-radius: 8px;
+  padding: 0.75rem 1rem;
+  cursor: pointer;
+  background: var(--button-bg);
+  color: var(--button-text);
+  transition: background-color 0.3s ease;
+}
+
+.navbar-button:hover:not(:disabled) {
+  opacity: 0.9;
+}
+
+.navbar-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.clear-button {
+  background: #c5c5c5;
+  color: rgb(0, 0, 0);
+}
+
+.clear-button:hover:not(:disabled) {
+  background: #bdb8b8;
+}
+
+.logout-button {
+  background: #ef44ec;
+  color: white;
+}

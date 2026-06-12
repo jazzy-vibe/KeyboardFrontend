@@ -1,0 +1,28 @@
+.key {
+  border: none;
+  border-radius: 12px;
+  padding: 1rem;
+  margin: 4px;
+  min-width: 60px;
+  cursor: pointer;
+  transition: all .2s;
+  background: var(--key-bg);
+  color: var(--text);
+}
+
+.key:hover {
+  background: var(--key-hover);
+}
+
+.key.active {
+  background: var(--active-key-bg);
+  color: var(--active-key-text);
+}
+
+.key-wide {
+  min-width: 120px;
+}
+
+.key-space {
+  min-width: 300px;
+}
